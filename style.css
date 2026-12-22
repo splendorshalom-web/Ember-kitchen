@@ -1,0 +1,197 @@
+* { 
+  box-sizing:border-box;
+}
+
+html { 
+  scroll-behavior:smooth;
+}
+
+body { 
+  margin:0; 
+  background:#000; 
+  color:#fff; 
+  font-family:system-ui,sans-serif; 
+}
+
+h1,h2,h3 {
+  line-height:1.2; 
+  margin-top:0; 
+}
+
+h2 {
+  font-size:28px; 
+  margin-bottom:15px; 
+}
+
+p { 
+  font-size:16px; 
+  line-height:1.6; 
+  color:#ccc; 
+}
+
+a {
+  color:#fff; 
+  text-decoration:none; 
+}
+
+
+section 
+{ padding:40px max(20px, calc(50% - 430px)); 
+  scroll-margin-top:120px; 
+}
+
+header { 
+  position:sticky; 
+  top:0; 
+  z-index:1; 
+  background:#000; 
+  border-bottom:1px solid #333; 
+}
+
+nav {
+  padding:8px 15px 0; 
+}
+
+.top {
+  display:flex; 
+  justify-content:space-between; 
+  align-items:center; 
+  gap:10px; 
+}
+
+.logo {
+  font-size:clamp(18px,5.5vw,24px); 
+  font-weight:bold; 
+  white-space:nowrap; 
+}
+
+nav ul {
+  display:flex; 
+  justify-content:center; 
+  gap:10px; 
+  list-style:none; 
+  margin:0; 
+  padding:0; 
+}
+
+nav ul a {
+  display:block; 
+  font-size:14px; 
+  padding:14px 6px; 
+  min-height:48px; 
+}
+
+
+.btn {
+  display:inline-flex; 
+  align-items:center; 
+  min-height:48px; 
+  padding:0 20px; 
+  border-radius:6px; 
+  background:#f59e0b; 
+  color:#111; 
+  font-weight:bold; 
+}
+
+.btn:hover {
+  background:#d97706; 
+}
+
+
+#home {
+  text-align:center; 
+  padding-top:20px; 
+}
+
+#home h1 {
+  font-size:40px; 
+  color:#f59e0b; 
+}
+
+#home p {
+  font-size:18px; 
+}
+
+.link {
+  display:block; 
+  padding:14px; 
+}
+
+
+#menu {
+  background:#111; 
+}
+
+#about, #contact {
+  background:#1a1a1a; 
+}
+
+#contact p a {
+  color:#d97706; 
+  font-weight:bold; 
+}
+
+
+.menu-container {
+  display:grid; 
+  grid-template-columns:1fr; 
+  gap:20px; 
+}
+
+.menu-item {
+  background:#222; 
+  border-radius:8px; 
+  overflow:hidden; 
+  box-shadow:0 4px 10px rgba(0,0,0,.3); 
+}
+
+.menu-item img {
+  display:block; 
+  width:100%; 
+  height:170px; 
+  object-fit:cover; 
+}
+
+.menu-item div {
+  padding:20px; 
+}
+
+.menu-item h3 {
+  font-size:20px;
+  margin-bottom:10px; 
+}
+
+.menu-item p {
+  margin:0 0 10px; 
+}
+
+.menu-item span {
+  color:#d97706; 
+  font-weight:bold; 
+  font-size:18px; 
+}
+
+
+details {
+  background:#222; 
+  border-radius:8px; 
+  padding:0 16px; 
+  margin-bottom:10px; 
+}
+
+summary {
+  padding:12px 0; 
+  min-height:48px; 
+  cursor:pointer; 
+}
+
+footer {
+  padding:20px;
+  text-align:center; 
+}
+
+
+@media (min-width:768px) {
+  .menu-container { grid-template-columns:1fr 1fr; }
+}
+
